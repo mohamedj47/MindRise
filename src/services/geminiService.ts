@@ -95,7 +95,10 @@ export const generateSpeech = async (): Promise<null> => {
   return null;
 };
 
-export const streamSpeech = async (): Promise<void> => {
+export const streamSpeech = async (
+  _text?: string,
+  _onChunk?: (base64: string) => void
+): Promise<void> => {
   return;
 };
 

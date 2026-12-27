@@ -7,7 +7,7 @@ import { LiveVoiceModal } from './LiveVoiceModal';
 import { LessonBrowser } from './LessonBrowser';
 import { YouTubeModal } from './YouTubeModal';
 import { VideoResult } from '../data/videoData';
-import { Send, Sparkles, ChevronRight, HelpCircle, FileText, Lightbulb, Bot, List, Printer, Mic, Camera, Paperclip, X, Image as ImageIcon, AudioLines, StopCircle, BrainCircuit, Globe, Youtube, PlayCircle, BadgePercent } from 'lucide-react';
+import { Send, Sparkles, ChevronRight, HelpCircle, FileText, Lightbulb, Bot, List, Printer, Mic, Camera, Paperclip, X, Image as ImageIcon, AudioLines, StopCircle, BrainCircuit, Globe, PlayCircle, BadgePercent } from 'lucide-react';
 
 interface ChatInterfaceProps {
   grade: GradeLevel;

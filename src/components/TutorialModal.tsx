@@ -1,6 +1,6 @@
 
 import React, { useEffect, useRef } from 'react';
-import { X, Youtube, Mic, Camera, List, Sparkles } from 'lucide-react';
+import { X, PlayCircle, Mic, Camera, List, Sparkles } from 'lucide-react';
 
 interface TutorialModalProps {
   isOpen: boolean;
@@ -79,7 +79,7 @@ export const TutorialModal: React.FC<TutorialModalProps> = ({ isOpen, onClose })
             ) : (
                 <div className="p-6 flex flex-col items-center">
                     <div className="w-16 h-16 md:w-20 md:h-20 bg-red-600 rounded-full flex items-center justify-center text-white mb-4 shadow-lg shadow-red-900/50 animate-pulse group-hover:scale-110 transition-transform cursor-pointer">
-                        <Youtube size={32} className="fill-current md:w-10 md:h-10" />
+                        <PlayCircle size={32} className="fill-current md:w-10 md:h-10" />
                     </div>
                     <h3 className="text-white text-lg md:text-xl font-bold mb-2">فيديو شرح التطبيق</h3>
                     <p className="text-slate-300 text-xs md:text-sm max-w-md">
